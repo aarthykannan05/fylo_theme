@@ -1,0 +1,243 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Fylo Landing Page</title>
+  <link rel="icon" type="image/png" sizes="32x32" href="./images/favicon-32x32.png">
+
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+    body {
+      font-family: Arial, sans-serif;
+      background-color: hsl(218, 28%, 13%);
+      color: white;
+      line-height: 1.5;
+    }
+    img {
+      max-width: 100%;
+      display: block;
+    }
+    header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 2rem;
+      background-color: hsl(217, 28%, 15%);
+    }
+    header nav a {
+      margin-left: 2rem;
+      text-decoration: none;
+      color: white;
+      font-weight: bold;
+    }
+    .container {
+      max-width: 1100px;
+      margin: auto;
+      padding: 3rem 1.5rem;
+      text-align: center;
+    }
+    h2, h3 {
+      margin: 1rem 0;
+    }
+    p {
+      opacity: 0.9;
+    }
+    button {
+      background-color: hsl(176, 68%, 64%);
+      border: none;
+      padding: 0.8rem 2rem;
+      border-radius: 50px;
+      font-weight: bold;
+      cursor: pointer;
+      margin-top: 1rem;
+    }
+
+    /* Rows (features, testimonials, etc.) */
+    .row-2, .row-3, .row-4, .row-5, .last-row {
+      display: flex;
+      justify-content: center;
+      gap: 2rem;
+      margin-top: 3rem;
+      flex-wrap: wrap; /* Allows wrapping on mobile */
+    }
+    .col-1, .col-2, .col-3, .col-4 {
+      flex: 1 1 300px;
+      text-align: center;
+      background: hsl(217, 28%, 15%);
+      padding: 1.5rem;
+      border-radius: 8px;
+    }
+    .row-4 {
+      align-items: center;
+      text-align: left;
+    }
+    .row-4 .col-2 {
+      background: none;
+    }
+    .row-8 {
+      margin-top: 2rem;
+    }
+    .row-8 input {
+      padding: 0.8rem;
+      width: 250px;
+      border-radius: 50px;
+      border: none;
+      margin-right: 0.5rem;
+    }
+
+    /* Footer */
+    footer {
+      background-color: hsl(216, 53%, 9%);
+      padding: 3rem 1.5rem;
+    }
+    footer p {
+      margin-bottom: 0.5rem;
+    }
+
+    /* RESPONSIVE DESIGN */
+    @media (max-width: 768px) {
+      header {
+        flex-direction: column;
+        text-align: center;
+      }
+      header nav {
+        margin-top: 1rem;
+      }
+      .row-4 {
+        flex-direction: column;
+        text-align: center;
+      }
+      .row-8 input {
+        width: 100%;
+        margin-bottom: 1rem;
+      }
+      .row-8 button {
+        width: 100%;
+      }
+      .last-row {
+        flex-direction: column;
+        text-align: center;
+      }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <img src="./images/logo.svg" alt="Fylo Logo">
+    <nav>
+      <a href="#">Features</a>
+      <a href="#">Team</a>
+      <a href="#">Sign In</a>
+    </nav>
+  </header>
+
+  <section class="hero">
+    <div class="container">
+      <div class="logo">
+        <img src="./images/illustration-intro.png" alt="Intro Illustration">
+        <h2>All your files in one secure location,<br>accessible anywhere.</h2>
+        <p>Fylo stores all your most important files in one secure location.<br>
+           Access them wherever you need, share and collaborate with friends, family, and co-workers.</p>
+        <button>Get Started</button>
+      </div>
+
+      <div class="row-2">
+        <div class="col-1">
+          <img src="./images/icon-access-anywhere.svg" alt="">
+          <h2>Access your files, anywhere</h2>
+          <p>The ability to use a smartphone, tablet, or computer to access your account means your files follow you everywhere.</p>
+        </div>
+        <div class="col-2">
+          <img src="./images/icon-security.svg" alt="">
+          <h2>Security you can trust</h2>
+          <p>2-factor authentication and user-controlled encryption are just a couple of the security features we allow to help secure your files.</p>
+        </div>
+      </div>
+
+      <div class="row-3">
+        <div class="col-1">
+          <img src="./images/icon-collaboration.svg" alt="">
+          <h2>Real-time collaboration</h2>
+          <p>Securely share files and folders with friends, family and colleagues for live collaboration. No email attachments required.</p>
+        </div>
+        <div class="col-2">
+          <img src="./images/icon-any-file.svg" alt="">
+          <h2>Store any type of file</h2>
+          <p>Whether you're sharing holiday photos or work documents, Fylo has you covered allowing for all file types to be securely stored and shared.</p>
+        </div>
+      </div>
+
+      <div class="row-4">
+        <div class="col-1">
+          <img src="./images/illustration-stay-productive.png" alt="">
+        </div>
+        <div class="col-2">
+          <h3>Stay productive,<br>wherever you are</h3>
+          <p>Never let location be an issue when accessing your files. Fylo has you covered for all of your file storage needs.</p>
+          <p>Securely share files and folders with friends, family and colleagues for live collaboration. No email attachments required.</p>
+          <p>See how Fylo works <img src="./images/icon-arrow.svg" alt=""></p>
+        </div>
+      </div>
+
+      <div class="row-5">
+        <div class="col-1">
+          <p>Fylo has improved our team productivity by an order of magnitude. Since making the switch our team has 
+  become a well-oiled collaboration machine.</p>
+        </div>
+        <div class="col-2">
+          <p>Fylo has improved our team productivity by an order of magnitude. Since making the switch our team has 
+  become a well-oiled collaboration machine.</p>
+        </div>
+        <div class="col-3">
+          <p>Fylo has improved our team productivity by an order of magnitude. Since making the switch our team has 
+  become a well-oiled collaboration machine.
+</p>
+        </div>
+      </div>
+
+      <div class="row-6">
+        <h2>Get early access today</h2>
+      </div>
+      <div class="row-7">
+        <p>It only takes a minute to sign up and our free starter tier is extremely generous. If you have any 
+  questions, our support team would be happy to help you.</p>
+      </div>
+      <div class="row-8">
+        <input type="email" placeholder="email@example.com">
+        <button>Get Started For Free</button>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <div><img src="./images/logo.svg" alt="Fylo Logo"></div>
+    <div class="last-row">
+      
+      <div class="col-1">
+        <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et 
+  dolore magna aliqua</p>
+      </div>
+      <div class="col-2">
+        <p>+1-543-123-4567</p>
+        <p>example@fylo.com</p>
+      </div>
+      <div class="col-3">
+        <p>About Us</p>
+        <p>Jobs</p>
+        <p>Press</p>
+        <p>Blog</p>
+      </div>
+      <div class="col-4">
+        <p>Contact Us</p>
+        <p>Terms</p>
+        <p>Privacy</p>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>
